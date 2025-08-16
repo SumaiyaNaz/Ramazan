@@ -1,0 +1,41 @@
+body {
+    background: #ca693c;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.container {
+    background: #F8B259;
+    padding: 30px;
+    max-width: 400px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #000000;
+}
+
+#countdown {
+    display: flex;
+    justify-content: space-around;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+#countdown p {
+    margin: 0;
+}
+
+span {
+    font-size: 24px;
+    color: #dc3545;
+}
+
+#message {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #bb3e18;
+}
